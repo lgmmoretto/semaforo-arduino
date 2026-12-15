@@ -15,3 +15,18 @@ Tinkercad Circuits https://www.tinkercad.com/
 
 ### Funcionamento
 O sistema executa uma sequência de acionamento dos LEDs, simulando o funcionamento de um semáforo convencional.
+
+## Update para v2.0
+Adicionada ao sistema a função de semáforo para pedestres, criando assim duas sinalizações: sinalização de fluxo veicular e de fluxo de pedestres.
+
+<img width="1697" height="612" alt="image" src="https://github.com/user-attachments/assets/eec875cf-f08e-4488-949c-986c8a79ea95" />
+
+### Componentes utilizados (v2.0)
+- Arduino Uno
+- Protoboard pequena
+- 5 LEDs (2 vermelhos, 1 amarelo, 2 verdes)
+- 5 resistores 220Ω
+- Jumpers
+
+### Link de acesso ao simulador no Tinkercad
+https://www.tinkercad.com/things/brZb1kFo7y7-d01c09-semana-3-semaforos
