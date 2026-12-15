@@ -29,7 +29,7 @@ Adicionada ao sistema a função de semáforo para pedestres, criando assim duas
 - Jumpers
 
 ### Link de acesso ao simulador no Tinkercad
-https://www.tinkercad.com/things/brZb1kFo7y7-d01c09-semana-3-semaforos
+https://www.tinkercad.com/things/brZb1kFo7y7-d01c09-semana-3-semaforos?sharecode=Sc5baPazOc4-CEalh4n8HZ3tkNMllLHJvvjyjcLcjjo
 
 ## Uso na escola
 O projeto pode ser utilizado com estudantes do 2º ano do Ensino Fundamental para dar melhor dinâmica de aprendizado da habilidade EF02GE03 da BNCC na disciplina de Geografia, que busca o desenvolvimento em "Comparar diferentes meios de transporte e de comunicação, indicando o seu papel na conexão entre lugares, e discutir os riscos para a vida e para o ambiente e seu uso responsável" (BRASIL, 2018). A partir da apresentação do ambiente de simulação do Tinkercad Circuits, os alunos serão conduzidos à prototipagem do semáforo com o Arduino e, após consolidada a fase de experimentação com a programação (preferencialmente em blocos) e montagem do sistema, pode ser realizada uma dinâmica interativa corporal em sala de aula que busca simular uma situação de trânsito real, permitindo que os alunos compreendam os comandos de "pare", "reduza a velocidade" e "siga" para os veículos, além de compreender como deve ser feita a utilização do semáforo de pedestres, tendo em mente a garantia de segurança e integridade física de todas as pessoas.
